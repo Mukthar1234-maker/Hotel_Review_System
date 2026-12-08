@@ -1,0 +1,6 @@
+{
+  "name": "Vespera Stays",
+  "description": "Verified hospitality & stay review platform with audited guest critiques, score breakdowns, and hardened security architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
